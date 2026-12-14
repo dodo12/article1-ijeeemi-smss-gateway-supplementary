@@ -1,0 +1,8 @@
+scenario,network_availability,base_success,mean_delay_s,load_per_min,outage_mean_s,parameter_status
+S1_nominal,0.995,0.985,7.0,4,0,illustrative simulation assumption; not field-measured
+S2_intermittent,0.82,0.965,11.0,4,90,illustrative simulation assumption; not field-measured
+S3_transmission_failure,0.94,0.78,13.0,4,20,illustrative simulation assumption; not field-measured
+S4_delayed_ack,0.97,0.94,18.0,4,10,illustrative simulation assumption; not field-measured
+S5_duplicate_delivery,0.98,0.96,9.0,4,10,illustrative simulation assumption; not field-measured
+S6_high_load,0.96,0.93,10.0,35,15,illustrative simulation assumption; not field-measured
+S7_gateway_restart,0.95,0.94,12.0,6,30,illustrative simulation assumption; not field-measured

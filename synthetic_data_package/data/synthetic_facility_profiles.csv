@@ -1,0 +1,6 @@
+synthetic_site_id,illustrative_facility_class,relative_event_weight,relative_priority_weight,data_status
+H01,University hospital,0.34,0.42,synthetic illustrative profile; not an actual hospital record
+H02,Regional referral hospital,0.27,0.31,synthetic illustrative profile; not an actual hospital record
+H03,Provincial hospital,0.18,0.22,synthetic illustrative profile; not an actual hospital record
+H04,Provincial hospital,0.13,0.16,synthetic illustrative profile; not an actual hospital record
+H05,District hospital,0.08,0.1,synthetic illustrative profile; not an actual hospital record

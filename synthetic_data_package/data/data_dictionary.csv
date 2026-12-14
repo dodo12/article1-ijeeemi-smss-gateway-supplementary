@@ -1,0 +1,13 @@
+variable,description,unit_or_type
+message_id,Unique synthetic notification identifier,categorical
+scenario,Controlled simulation scenario,categorical
+configuration,Gateway reliability configuration,categorical
+synthetic_site_id,Illustrative facility profile identifier,categorical
+priority_level,"1=highest, 4=lowest; assigned synthetically",ordinal
+attempts,Number of transmission attempts,count
+delivered,1 if the model reports SMS delivery; otherwise 0,binary
+ack_received,1 if modelled acknowledgement arrives within timeout,binary
+application_confirmed,1 if delivery and acknowledgement are both successful,binary
+end_to_end_delay_s,"Modelled queue, restart, transmission and retry delay",seconds
+duplicate_count,Number of duplicate application deliveries in the model,count
+data_status,Explicit provenance label,text
