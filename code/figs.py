@@ -1,3 +1,7 @@
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "synthetic_data_package", "data") + os.sep
+OUT = os.path.join(ROOT, "results") + os.sep
 import json, math
 import numpy as np, pandas as pd
 import matplotlib
@@ -9,7 +13,7 @@ plt.rcParams.update({"font.family": "Liberation Sans", "font.size": 8, "axes.lin
                      "axes.spines.top": False, "axes.spines.right": False,
                      "xtick.major.width": .6, "ytick.major.width": .6, "legend.frameon": False,
                      "savefig.dpi": 300, "figure.dpi": 150})
-OUT = "/home/claude/out/"
+OUT = OUT
 R = pd.read_csv(OUT + "table_results.csv")
 M = pd.read_csv(OUT + "table_verification.csv")
 S = json.load(open(OUT + "sensitivity.json"))

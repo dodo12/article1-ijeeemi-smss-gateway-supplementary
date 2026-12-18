@@ -1,3 +1,7 @@
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "synthetic_data_package", "data") + os.sep
+OUT = os.path.join(ROOT, "results") + os.sep
 import json, math, warnings
 from pathlib import Path
 import numpy as np
@@ -5,8 +9,8 @@ import pandas as pd
 from scipy import stats
 
 warnings.filterwarnings("ignore")
-D = Path("/home/claude/pkg/data")
-OUT = Path("/home/claude/out"); OUT.mkdir(exist_ok=True)
+D = Path(DATA)
+OUT = Path(OUT); OUT.mkdir(exist_ok=True)
 
 ev = pd.read_csv(D / "synthetic_message_events.csv")
 arr = pd.read_csv(D / "synthetic_maintenance_event_arrivals.csv")
